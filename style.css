@@ -1,0 +1,102 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ececd1;
+    flex-wrap: wrap;
+    font-family: 'Montserrat', sans-serif;
+}
+
+article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    background-color: #fff;
+    max-width: 500px;
+    /* max-height: 300px; */
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 1.5rem;
+    gap: 5px;
+}
+
+h1 {
+    color: rgb(88, 87, 87);
+    font-size: 15px
+}
+
+h2 {
+    font-size: 28px
+}
+
+p {
+    color: rgb(88, 87, 87);
+    font-size: 15px
+}
+
+img {
+    border-radius: 15px 0 0 15px;
+}
+
+a {
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: #4ba383;
+    color: white;
+    padding: 0.7rem;
+    border-radius: 5px
+}
+
+.prices {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.new-price {
+    color: #4ba383;
+    font-size: 28px;
+}
+
+.old-price {
+    color: rgb(88, 87, 87);
+    font-size: 15px;
+    text-decoration: line-through;
+}
+
+@media (max-width: 500px) {
+    main {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    article {
+        display: flex;
+        flex-direction: column;
+        max-width: 300px;
+        gap: 5px;
+    }
+
+    img {
+        border-radius: 15px 15px 0 0;
+        max-width: 300px;
+        max-height: 300px;
+        width: 100%;
+    }
+}
